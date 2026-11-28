@@ -7,6 +7,7 @@ using MinutoUtil.Core.Llm;
 using MinutoUtil.Core.Scripts;
 using MinutoUtil.Core.Sources;
 using MinutoUtil.Core.Publishing;
+using MinutoUtil.Core.Quiz;
 using MinutoUtil.Core.Video;
 
 /// <summary>
@@ -98,7 +99,7 @@ internal static class CloudCommands
             {
                 case "next":
                     if (Option(args, "--remake") is { Length: > 0 } remake)
-                        return Started(state, tag, flow.Remake(RunTag.Validate(remake)), left: -1, review: state.Settings().Review);
+                        return Started(state, tag, flow.Remake(RunTag.Validate(remake)), left: -1, review: state.Settings().Review && config.Quiz is null);
                     if (Option(args, "--continue") is { Length: > 0 })
                     {
                         // The same run goes on after its script review: same tag, same topic.
@@ -209,6 +210,23 @@ internal static class CloudCommands
     private static async Task<int> NextAsync(CloudState state, string tag, Channel channel, Func<string, string?> key,
         string? article, TelegramNotifier telegram, CancellationToken ct)
     {
+        // A quiz channel needs no topic queue: the run takes the next format of quiz.formats, or the one the owner named
+        // with /novo ("emoji", "versus", ...). The review step is for scripts, and a quiz has none, so it is never on.
+        if (channel.Config.Quiz is { } quiz)
+        {
+            var format = QuizRun.NextFormat(quiz, state.Runs());
+            if (!string.IsNullOrWhiteSpace(article))
+            {
+                var asked = article.Trim().ToLowerInvariant();
+                if ((QuizRun.FormatOf(asked) ?? QuizRun.FormatOf(QuizRun.ArticlePrefix + asked)) is not { } named)
+                {
+                    await telegram.SendTextAsync($"🤔 \"{TextUtil.Truncate(article.Trim(), 60)}\" não é um formato de quiz. Formatos: {string.Join(", ", QuizRun.KnownFormats)}.", ct);
+                    return 3;
+                }
+                format = named;
+            }
+            return Started(state, tag, new BacklogTopic(QuizRun.ArticleFor(format), 0, quiz.Topic), left: -1, review: false);
+        }
         var backlog = channel.Backlog();
         var (next, left) = state.NextTopic(backlog);
         if (!string.IsNullOrWhiteSpace(article))

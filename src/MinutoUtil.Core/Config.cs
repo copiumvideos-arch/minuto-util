@@ -27,6 +27,12 @@ public sealed record AppConfig
     /// </summary>
     public NewsOptions? News { get; init; }
 
+    /// <summary>
+    /// A quiz channel (Profissão Spoiler since 2026-11-28): every run renders a "guess the game" quiz with
+    /// tools/quiz instead of a narrated script. Null for a narrated channel.
+    /// </summary>
+    public QuizOptions? Quiz { get; init; }
+
     /// <summary>Kinds of video other than the channel's usual one, each picked by its series name (a topic's "topic").</summary>
     public IReadOnlyList<VideoFormat> Formats { get; init; } = [];
 
@@ -165,6 +171,30 @@ public sealed record StoryOptions
 }
 
 /// <summary>The date window and official sources of a news channel (config.json "news").</summary>
+public sealed record QuizOptions
+{
+    /// <summary>The quiz folder, from the repository root: catalog.json, frames/, and the pictures from the release.</summary>
+    public string Folder { get; init; } = "";
+
+    /// <summary>
+    /// The formats in the order the runs take them (one format per video, the owner's rule): crop, novowels, emoji,
+    /// clues, complete, silhouette, versus. A run takes the one after the last quiz run's format.
+    /// </summary>
+    public IReadOnlyList<string> Formats { get; init; } = ["crop"];
+
+    /// <summary>Rounds per video; a format with its own number in <see cref="RoundsByFormat"/> uses that.</summary>
+    public int Rounds { get; init; } = 10;
+
+    public IReadOnlyDictionary<string, int> RoundsByFormat { get; init; } = new Dictionary<string, int>();
+
+    /// <summary>The run's topic for a quiz (the Telegram caption shows it); the article is "quiz-&lt;format&gt;".</summary>
+    public string Topic { get; init; } = "Quiz";
+
+    public IReadOnlyList<string> Hashtags { get; init; } = ["quiz", "games", "jogos", "gamer"];
+
+    public int RoundsFor(string format) => RoundsByFormat.TryGetValue(format, out var n) ? n : Rounds;
+}
+
 public sealed record NewsOptions
 {
     /// <summary>A launch, beta or early access counts as news for this many days after its date.</summary>

@@ -1,0 +1,543 @@
+{
+ "sources": [
+  {
+   "id": "nq1M_Wc4FIc",
+   "channel": "PlayStation",
+   "title": "Marvel's Spider-Man 2 - Be Greater. Together. Trailer I PS5 Games",
+   "duration": 67.0,
+   "rejected": true
+  },
+  {
+   "id": "1E051WtpyWg",
+   "channel": "PlayStation",
+   "title": "Marvel's Spider-Man Remastered - PC Features Trailer I PC Games",
+   "duration": 93.0
+  },
+  {
+   "id": "q4GdJVvdxss",
+   "channel": "PlayStation",
+   "title": "Marvel’s Spider-Man – Be Greater Extended Trailer | PS4",
+   "duration": 85.0
+  },
+  {
+   "id": "Tsf5Wjb1uAM",
+   "channel": "PlayStation",
+   "title": "Marvel’s Spider-Man Remastered – Launch Trailer I PC Games",
+   "duration": 60.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/1817070/tr-1E051WtpyWg-0056.jpg",
+   "source": "1E051WtpyWg",
+   "t": 56,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1520,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      676,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-1E051WtpyWg-0071.jpg",
+   "source": "1E051WtpyWg",
+   "t": 71,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1184,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-1E051WtpyWg-0075.jpg",
+   "source": "1E051WtpyWg",
+   "t": 75,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-1E051WtpyWg-0005.jpg",
+   "source": "1E051WtpyWg",
+   "t": 5,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1352,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-1E051WtpyWg-0062.jpg",
+   "source": "1E051WtpyWg",
+   "t": 62,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0061.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 61,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      962
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0049.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 49,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0056.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 56,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1768,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0037.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 37,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1016,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0006.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 6,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      676,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-q4GdJVvdxss-0031.jpg",
+   "source": "q4GdJVvdxss",
+   "t": 31,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1866,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-Tsf5Wjb1uAM-0038.jpg",
+   "source": "Tsf5Wjb1uAM",
+   "t": 38,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1936,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-Tsf5Wjb1uAM-0046.jpg",
+   "source": "Tsf5Wjb1uAM",
+   "t": 46,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      2024,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      1090
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-Tsf5Wjb1uAM-0022.jpg",
+   "source": "Tsf5Wjb1uAM",
+   "t": 22,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1016,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-Tsf5Wjb1uAM-0014.jpg",
+   "source": "Tsf5Wjb1uAM",
+   "t": 14,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1096,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1817070/tr-Tsf5Wjb1uAM-0033.jpg",
+   "source": "Tsf5Wjb1uAM",
+   "t": 33,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1402,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

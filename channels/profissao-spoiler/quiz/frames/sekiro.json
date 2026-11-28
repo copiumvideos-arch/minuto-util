@@ -1,0 +1,682 @@
+{
+ "sources": [
+  {
+   "id": "rXMX4YJ7Lks",
+   "channel": "PlayStation",
+   "title": "Sekiro: Shadows Die Twice - Official Launch Trailer | PS4",
+   "duration": 168.0
+  },
+  {
+   "id": "4OgoTZXPACo",
+   "channel": "GameSpot",
+   "title": "Sekiro: Shadows Die Twice - Official Trailer | E3 2018",
+   "duration": 150.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0138.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 138,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2104,
+      898
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0059.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 59,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1684,
+      642
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0118.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 118,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      676,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0097.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 97,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0013.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 13,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1016,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0085.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 85,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      822,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0089.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 89,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0070.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 70,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      898
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0093.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 93,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      424,
+      834
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0018.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 18,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      938,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      760,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0132.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 132,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0047.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 47,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1402,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1096,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-rXMX4YJ7Lks-0053.jpg",
+   "source": "rXMX4YJ7Lks",
+   "t": 53,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1768,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0083.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 83,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0077.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 77,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0071.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 71,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      928,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0126.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 126,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1402,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      450
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0016.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 16,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0089.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 89,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0062.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 62,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0010.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 10,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      680,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/814380/tr-4OgoTZXPACo-0022.jpg",
+   "source": "4OgoTZXPACo",
+   "t": 22,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

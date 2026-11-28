@@ -10,6 +10,14 @@
     "retryFailedRuns": 1,
     "ideasUtcHours": [9]
   },
+  "quiz": {
+    "folder": "channels/profissao-spoiler/quiz",
+    "formats": ["crop", "emoji", "crop", "clues", "versus", "crop", "novowels", "complete", "crop", "silhouette"],
+    "rounds": 10,
+    "roundsByFormat": { "versus": 8, "silhouette": 8 },
+    "topic": "Quiz",
+    "hashtags": ["quiz", "games", "jogos", "gamer"]
+  },
   "story": {
     "topic": "Curiosidades de games",
     "englishArticle": "The Witcher 3: Wild Hunt",
@@ -78,7 +86,7 @@
     "redirectUri": "http://localhost:8723/callback/",
     "maxCaptionChars": 2200,
     "statusWaitSeconds": 300,
-    "discoveryHashtags": ["games", "curiosidadesgames", "gamer"],
+    "discoveryHashtags": ["quizgames", "videogames", "fyp"],
     "zernioUsername": "profissao.spoiler"
   }
 }

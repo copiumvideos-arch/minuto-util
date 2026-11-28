@@ -1,6 +1,7 @@
 ﻿using MinutoUtil.Core;
 using MinutoUtil.Core.Llm;
 using MinutoUtil.Core.Media;
+using MinutoUtil.Core.Quiz;
 using MinutoUtil.Core.Scripts;
 using MinutoUtil.Core.Sources;
 using MinutoUtil.Core.Video;
@@ -68,6 +69,9 @@ if (command is not "make")
           --steam-app   A trailer channel: the game's Steam app id, when the article's name does not find it.
           --youtube     A trailer channel: YouTube videos to cut instead (ids or links, comma separated).
           --script-only Stop after writing the script (a later make --run of the folder goes on from there).
+          --quiz-used   A quiz channel: the log of pictures already shown (default: used.json in quiz.folder).
+                        A quiz run's --article is "quiz-<format>" (crop, novowels, emoji, clues, complete,
+                        silhouette, versus); without one it takes the first of quiz.formats.
           footage       A trailer channel: downloads the game's trailers on this PC (YouTube refuses the cloud) into
                         the GitHub release footage-<game>, which the cloud runs of that game use before Steam or YouTube.
           check-script  Prints a run's script after the local fixes and checks; changes nothing, calls nothing.
@@ -131,6 +135,25 @@ Console.CancelKeyPress += (_, e) =>
     e.Cancel = true;
     cts.Cancel();
 };
+
+// A quiz channel (config "quiz") renders a "guess the game" quiz instead of a narrated script: no writer, no voice.
+if (config.Quiz is { } quizOptions)
+{
+    var quizFormat = QuizRun.FormatOf(config.Story.EnglishArticle) ?? quizOptions.Formats.FirstOrDefault() ?? "crop";
+    var usedPath = Option("--quiz-used") ?? Path.Combine(root, quizOptions.Folder, "used.json");
+    try
+    {
+        var quizResult = await new QuizRun(quizOptions, config.Video, root).RunAsync(folder, quizFormat, usedPath, cts.Token);
+        Log.Info($"done: {quizResult.VideoPath} ({quizResult.Duration:0.0}s, quiz {quizFormat})");
+        Log.Info($"contact sheet: {quizResult.ContactSheetPath}");
+        return 0;
+    }
+    catch (Exception ex) when (ex is not OperationCanceledException)
+    {
+        Log.Warn($"run failed: {ex.GetType().Name}: {ex.Message}");
+        return 1;
+    }
+}
 
 var usage = new RunUsage(config.Writer.MaxRequests, config.Writer.MaxSpareRequests);
 using var http = SafeHttp.CreatePublicClient(TimeSpan.FromSeconds(60));

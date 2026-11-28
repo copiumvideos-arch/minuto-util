@@ -1,0 +1,538 @@
+{
+ "sources": [
+  {
+   "id": "8z35rlAslsE",
+   "channel": "PlayStation",
+   "title": "PUBG: Battlegrounds - F2P Gameplay Trailer  | PS5, PS4",
+   "duration": 111.0
+  },
+  {
+   "id": "u1oqfdh4xBY",
+   "channel": "PUBG: BATTLEGROUNDS",
+   "title": "PUBG: BATTLEGROUNDS Cinematic trailer | PUBG",
+   "duration": 121.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0077.jpg",
+   "source": "8z35rlAslsE",
+   "t": 77,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      450
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0084.jpg",
+   "source": "8z35rlAslsE",
+   "t": 84,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1170,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0060.jpg",
+   "source": "8z35rlAslsE",
+   "t": 60,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1856,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0043.jpg",
+   "source": "8z35rlAslsE",
+   "t": 43,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      624
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      898
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0038.jpg",
+   "source": "8z35rlAslsE",
+   "t": 38,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1402,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2020,
+      642
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0007.jpg",
+   "source": "8z35rlAslsE",
+   "t": 7,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0033.jpg",
+   "source": "8z35rlAslsE",
+   "t": 33,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0051.jpg",
+   "source": "8z35rlAslsE",
+   "t": 51,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1688,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0068.jpg",
+   "source": "8z35rlAslsE",
+   "t": 68,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2020,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-8z35rlAslsE-0064.jpg",
+   "source": "8z35rlAslsE",
+   "t": 64,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2020,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0011.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 11,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      760,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0007.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 7,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0051.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 51,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      706
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0039.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 39,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1096,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0082.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 82,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0059.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 59,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0047.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 47,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2272,
+      642
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/578080/tr-u1oqfdh4xBY-0020.jpg",
+   "source": "u1oqfdh4xBY",
+   "t": 20,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

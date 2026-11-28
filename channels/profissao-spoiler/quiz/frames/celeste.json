@@ -1,0 +1,402 @@
+{
+ "sources": [
+  {
+   "id": "70d9irlxiB4",
+   "channel": "PlayStation",
+   "title": "Celeste - Launch Trailer | PS4",
+   "duration": 86.0
+  },
+  {
+   "id": "iofYDsA2yqg",
+   "channel": "Nintendo of America",
+   "title": "Celeste – Nintendo Switch Trailer",
+   "duration": 77.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0028.jpg",
+   "source": "70d9irlxiB4",
+   "t": 28,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      938,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      514
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0048.jpg",
+   "source": "70d9irlxiB4",
+   "t": 48,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      706
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0060.jpg",
+   "source": "70d9irlxiB4",
+   "t": 60,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1096,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0042.jpg",
+   "source": "70d9irlxiB4",
+   "t": 42,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1684,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0054.jpg",
+   "source": "70d9irlxiB4",
+   "t": 54,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1866,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0033.jpg",
+   "source": "70d9irlxiB4",
+   "t": 33,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-70d9irlxiB4-0066.jpg",
+   "source": "70d9irlxiB4",
+   "t": 66,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      770
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-iofYDsA2yqg-0031.jpg",
+   "source": "iofYDsA2yqg",
+   "t": 31,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1856,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      760,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-iofYDsA2yqg-0026.jpg",
+   "source": "iofYDsA2yqg",
+   "t": 26,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      938,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1600,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-iofYDsA2yqg-0039.jpg",
+   "source": "iofYDsA2yqg",
+   "t": 39,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1684,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-iofYDsA2yqg-0060.jpg",
+   "source": "iofYDsA2yqg",
+   "t": 60,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/504230/tr-iofYDsA2yqg-0048.jpg",
+   "source": "iofYDsA2yqg",
+   "t": 48,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "sources": [
+  {
+   "id": "wlP02yvRLxA",
+   "channel": "GameSpot",
+   "title": "Resident Evil 4 Remake Gameplay Trailer | Resident Evil Showcase",
+   "duration": 300.0
+  },
+  {
+   "id": "E69tKrfEQag",
+   "channel": "PlayStation",
+   "title": "Resident Evil 4 - 2nd Trailer | PS5 Games",
+   "duration": 135.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0176.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 176,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0244.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 244,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      514
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0251.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 251,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1688,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      424,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0196.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 196,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      680,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0216.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 216,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1264,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0190.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 190,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0210.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 210,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1016,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      898
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0228.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 228,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      624
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0142.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 142,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1516,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0154.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 154,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-wlP02yvRLxA-0200.jpg",
+   "source": "wlP02yvRLxA",
+   "t": 200,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1402,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1768,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-E69tKrfEQag-0065.jpg",
+   "source": "E69tKrfEQag",
+   "t": 65,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1432,
+      1090
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/2050650/tr-E69tKrfEQag-0094.jpg",
+   "source": "E69tKrfEQag",
+   "t": 94,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      938,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

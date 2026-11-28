@@ -1,0 +1,6 @@
+# Pictures come from the GitHub release quiz-assets-<assets-version.txt> (see README "Quiz channel").
+images/
+cutouts/
+frames/*.jpg
+used.json
+check/

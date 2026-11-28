@@ -154,6 +154,33 @@ jobs:
           (cd tools && uv sync --frozen --no-dev)
           dotnet build src/MinutoUtil.Cli -c Release -v q
 
+      # A quiz channel (config "quiz"): its pictures are too big for git, so they live in the release
+      # quiz-assets-<n> (n from the quiz folder's assets-version.txt), cached between runs.
+      - name: Quiz folder
+        id: quiz
+        run: |
+          dir=$(jq -r '.quiz.folder // empty' "channels/$CHANNEL/config.json")
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+          if [ -n "$dir" ]; then echo "version=$(tr -d '[:space:]' < "$dir/assets-version.txt")" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/cache@v4
+        if: steps.quiz.outputs.dir != ''
+        id: quiz-cache
+        with:
+          path: ~/quiz-assets
+          key: quiz-assets-${{ steps.quiz.outputs.version }}
+      - name: Quiz pictures
+        if: steps.quiz.outputs.dir != ''
+        env:
+          DIR: ${{ steps.quiz.outputs.dir }}
+          VERSION: ${{ steps.quiz.outputs.version }}
+        run: |
+          if [ ! -f ~/quiz-assets/quiz-assets.tar ]; then
+            mkdir -p ~/quiz-assets
+            gh release download "quiz-assets-$VERSION" -p quiz-assets.tar -D ~/quiz-assets
+          fi
+          tar -xf ~/quiz-assets/quiz-assets.tar -C "$DIR"
+          echo "$(find "$DIR/images" -name '*.jpg' | wc -l) quiz pictures"
+
       # continue: the run's folder (sources, script) saved after its script review, then the owner's edit if any.
       - name: Restore the run
         id: restore
@@ -233,7 +260,7 @@ jobs:
             topic=$(jq -r .topic next.json)
             portuguese=$(jq -r .portugueseArticle next.json)
             $CLI make --run "output/$TAG" --article "$article" --portuguese-article "$portuguese" --year "$year" --topic "$topic" \
-              --quota-file "$CHANNEL_STATE/quota-state.json" $SCRIPT_ONLY
+              --quota-file "$CHANNEL_STATE/quota-state.json" --quiz-used "$CHANNEL_STATE/quiz-used.json" $SCRIPT_ONLY
             code=$?
             if [ "$code" != "4" ] || [ -n "$ARTICLE$REMAKE$CONTINUE" ]; then exit "$code"; fi
             reason=$(grep -h " WARN run failed" "output/$TAG/run.log" 2>/dev/null | tail -n 1 | cut -c 15-)

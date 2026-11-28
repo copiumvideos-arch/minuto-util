@@ -50,6 +50,10 @@ Python tools run with `uv run`, structured like Flopômetro in `D:\projects\cana
   facts-only scripts, Montserrat captions, never a spare writer (`writer.spareWriters` false: a run fails and waits
   for Gemini), a phrase said twice costs a rewrite (`writer.noRepeats`); README "Trailer channels". The games news
   mode (config `news`, `Sources/GameNews.cs`) is kept but off since 2026-11-09).
+  Since 2026-11-28 Profissão Spoiler is a games trivia quiz (config `quiz`, `Quiz/QuizRun.cs`, `tools/quiz/`,
+  `channels/profissao-spoiler/quiz/`): one format per video, rotating; no narration; pictures never repeat
+  (`quiz-used.json` on the state branch); the pictures are the release `quiz-assets-<n>`. README "Quiz channel".
+  The narrated settings in its config stay for a return to the old format.
 
 ## Channel style
 

@@ -1,0 +1,362 @@
+{
+ "sources": [
+  {
+   "id": "A88YiZdXugA",
+   "channel": "Valve",
+   "title": "Portal 2 - Full Co-op Trailer",
+   "duration": 117.0
+  },
+  {
+   "id": "4iFDPEO6vYA",
+   "channel": "Valve",
+   "title": "Portal 2: Perfect 10",
+   "duration": 76.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/620/tr-A88YiZdXugA-0015.jpg",
+   "source": "A88YiZdXugA",
+   "t": 15,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0069.jpg",
+   "source": "A88YiZdXugA",
+   "t": 69,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0087.jpg",
+   "source": "A88YiZdXugA",
+   "t": 87,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      928,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0059.jpg",
+   "source": "A88YiZdXugA",
+   "t": 59,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2104,
+      770
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0032.jpg",
+   "source": "A88YiZdXugA",
+   "t": 32,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0079.jpg",
+   "source": "A88YiZdXugA",
+   "t": 79,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0075.jpg",
+   "source": "A88YiZdXugA",
+   "t": 75,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0064.jpg",
+   "source": "A88YiZdXugA",
+   "t": 64,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      676,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-A88YiZdXugA-0046.jpg",
+   "source": "A88YiZdXugA",
+   "t": 46,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1518,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2020,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-4iFDPEO6vYA-0027.jpg",
+   "source": "4iFDPEO6vYA",
+   "t": 27,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-4iFDPEO6vYA-0037.jpg",
+   "source": "4iFDPEO6vYA",
+   "t": 37,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/620/tr-4iFDPEO6vYA-0063.jpg",
+   "source": "4iFDPEO6vYA",
+   "t": 63,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

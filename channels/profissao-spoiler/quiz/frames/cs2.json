@@ -1,0 +1,153 @@
+{
+ "sources": [
+  {
+   "id": "nSE38xjMLqE",
+   "channel": "Valve",
+   "title": "Counter-Strike 2 - Launch Trailer",
+   "duration": 56.0
+  },
+  {
+   "id": "edYCtaNueQY",
+   "channel": "Valve",
+   "title": "Counter-Strike: Global Offensive Trailer",
+   "duration": 235.0,
+   "rejected": true
+  },
+  {
+   "id": "c80dVYcL69E",
+   "channel": "GameSpot",
+   "title": "Counter-Strike 2 - Official Launch Trailer",
+   "duration": 57.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/730/tr-nSE38xjMLqE-0020.jpg",
+   "source": "nSE38xjMLqE",
+   "t": 20,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/730/tr-nSE38xjMLqE-0034.jpg",
+   "source": "nSE38xjMLqE",
+   "t": 34,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1520,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1852,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/730/tr-nSE38xjMLqE-0027.jpg",
+   "source": "nSE38xjMLqE",
+   "t": 27,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      624
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/730/tr-nSE38xjMLqE-0046.jpg",
+   "source": "nSE38xjMLqE",
+   "t": 46,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      2024,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

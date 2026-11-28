@@ -1,0 +1,31 @@
+{
+ "sources": [
+  {
+   "id": "91t0ha9x0AE",
+   "channel": "IGN",
+   "title": "Hades - Official Animated Trailer",
+   "duration": 93.0,
+   "rejected": true
+  },
+  {
+   "id": "WzJ_UhPptBQ",
+   "channel": "GameSpot",
+   "title": "Hades 2 Official Reveal Trailer | The Game Awards 2022",
+   "duration": 133.0,
+   "rejected": true
+  },
+  {
+   "id": "ClZe5x8Tfiw",
+   "channel": "GameSpot Trailers",
+   "title": "Hades - Official Gameplay Reveal Trailer | The Game Awards 2018",
+   "duration": 133.0
+  },
+  {
+   "id": "mD8x5xLHRho",
+   "channel": "Nintendo of America",
+   "title": "Hades - Launch Trailer - Nintendo Switch",
+   "duration": 157.0
+  }
+ ],
+ "frames": []
+}

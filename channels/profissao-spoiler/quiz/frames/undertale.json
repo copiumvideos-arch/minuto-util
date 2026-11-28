@@ -1,0 +1,94 @@
+{
+ "sources": [
+  {
+   "id": "SqjY_-beWi0",
+   "channel": "IGN",
+   "title": "Undertale - Nintendo Switch Release Trailer",
+   "duration": 88.0
+  },
+  {
+   "id": "ycsnBIX8wTU",
+   "channel": "Nintendo of America",
+   "title": "Undertale - Release Trailer - Nintendo Switch",
+   "duration": 88.0
+  },
+  {
+   "id": "oRN6341NB7Y",
+   "channel": "XBOX",
+   "title": "UNDERTALE Xbox One Announce Trailer",
+   "duration": 65.0
+  },
+  {
+   "id": "cph6XMXRKzY",
+   "channel": "PlayStation",
+   "title": "UNDERTALE - PS4, PS Vita Announce Trailer | E3 2017",
+   "duration": 118.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/391540/tr-SqjY_-beWi0-0058.jpg",
+   "source": "SqjY_-beWi0",
+   "t": 58,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1184,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/391540/tr-ycsnBIX8wTU-0058.jpg",
+   "source": "ycsnBIX8wTU",
+   "t": 58,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1184,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

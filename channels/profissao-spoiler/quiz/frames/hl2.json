@@ -1,0 +1,26 @@
+{
+ "sources": [
+  {
+   "id": "O2W0N3uKXmo",
+   "channel": "Valve",
+   "title": "Half-Life: Alyx Announcement Trailer",
+   "duration": 109.0,
+   "rejected": true
+  },
+  {
+   "id": "3uKUSnY0HVs",
+   "channel": "IGN",
+   "title": "Half-Life: Alyx – Official Gameplay Trailer #3 (Combine Shootout)",
+   "duration": 145.0,
+   "rejected": true
+  },
+  {
+   "id": "U7bsw4v5VJs",
+   "channel": "IGN",
+   "title": "Half-Life 2 RTX - Official Full Ray Tracing and DLSS 4 Announcement Trailer",
+   "duration": 105.0,
+   "rejected": true
+  }
+ ],
+ "frames": []
+}

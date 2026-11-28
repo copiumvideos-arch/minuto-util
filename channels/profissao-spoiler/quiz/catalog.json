@@ -1,0 +1,1460 @@
+{
+ "_note": "One entry per game. Dates are the original first full release, checked on the linked page (2026-11-28). difficulty: 1 easy to 3 hard. Add games with tools/fetch_steam.py, then crops from the contact sheet.",
+ "games": [
+  {
+   "id": "among-us",
+   "name": "Among Us",
+   "appid": 945360,
+   "date": "2018-06-15",
+   "date_source": "https://en.wikipedia.org/wiki/Among_Us",
+   "reveal": "images/945360/04.jpg",
+   "crops": [
+    {
+     "image": "images/945360/04.jpg",
+     "center": [
+      840,
+      500
+     ],
+     "width": 600,
+     "difficulty": 1
+    }
+   ],
+   "emoji": {
+    "clue": "🚀🔪🕵",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Tripulantes",
+     "Impostor",
+     "Reunião de emergência"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "_____ Us",
+    "difficulty": 2
+   },
+   "silhouette": {
+    "cutout": "cutouts/amongus.png",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "stardew",
+   "name": "Stardew Valley",
+   "appid": 413150,
+   "date": "2016-02-26",
+   "date_source": "https://en.wikipedia.org/wiki/Stardew_Valley",
+   "reveal": "images/413150/01.jpg",
+   "crops": [
+    {
+     "image": "images/413150/07.jpg",
+     "center": [
+      760,
+      700
+     ],
+     "width": 520,
+     "difficulty": 1
+    }
+   ],
+   "emoji": {
+    "clue": "🌾🐔🎣",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Fazenda do avô",
+     "Galinhas",
+     "Pelican Town"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Stardew ______",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "cs2",
+   "name": "Counter-Strike 2",
+   "appid": 730,
+   "date": "2023-09-27",
+   "date_source": "https://en.wikipedia.org/wiki/Counter-Strike_2",
+   "reveal": "images/730/03.jpg",
+   "crops": [
+    {
+     "image": "images/730/08.jpg",
+     "center": [
+      1560,
+      780
+     ],
+     "width": 560,
+     "difficulty": 1
+    }
+   ],
+   "emoji": {
+    "clue": "💣🔫🏜",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Bomba C4",
+     "Terroristas",
+     "Mapa Dust II"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "portal2",
+   "name": "Portal 2",
+   "appid": 620,
+   "date": "2011-04-18",
+   "date_source": "https://en.wikipedia.org/wiki/Portal_2",
+   "reveal": "images/620/02.jpg",
+   "crops": [
+    {
+     "image": "images/620/03.jpg",
+     "center": [
+      1000,
+      500
+     ],
+     "width": 420,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🌀🧪🤖",
+    "difficulty": 3
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Arma de portais",
+     "Cubos",
+     "Robô com um olho"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "hollow-knight",
+   "name": "Hollow Knight",
+   "appid": 367520,
+   "date": "2017-02-24",
+   "date_source": "https://en.wikipedia.org/wiki/Hollow_Knight",
+   "reveal": "images/367520/02.jpg",
+   "crops": [
+    {
+     "image": "images/367520/02.jpg",
+     "center": [
+      280,
+      150
+     ],
+     "width": 480,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🐛🗡🕳",
+    "difficulty": 3
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Inseto com ferrão",
+     "Máscaras de vida",
+     "Hallownest"
+    ],
+    "difficulty": 3
+   },
+   "complete": {
+    "clue": "Hollow ______",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "god-of-war",
+   "name": "God of War",
+   "appid": 1593500,
+   "date": "2018-04-20",
+   "date_source": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+   "reveal": "images/1593500/02.jpg",
+   "crops": [
+    {
+     "image": "images/1593500/05.jpg",
+     "center": [
+      930,
+      420
+     ],
+     "width": 500,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🪓👦🐍",
+    "difficulty": 1
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Machado de gelo",
+     "Filho arqueiro",
+     "Serpente gigante"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "God of ___",
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/godofwar.png",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "rdr2",
+   "name": "Red Dead Redemption 2",
+   "appid": 1174180,
+   "date": "2018-10-26",
+   "date_source": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+   "reveal": "images/1174180/05.jpg",
+   "crops": [
+    {
+     "image": "images/1174180/05.jpg",
+     "center": [
+      420,
+      620
+     ],
+     "width": 520,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🤠🐴🏕",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Gangue de foras da lei",
+     "Ano de 1899",
+     "Cavalos"
+    ],
+    "difficulty": 3
+   },
+   "complete": {
+    "clue": "Red Dead _________ 2",
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/rdr2.png",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "witcher3",
+   "name": "The Witcher 3",
+   "appid": 292030,
+   "date": "2015-05-19",
+   "date_source": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+   "reveal": "images/292030/01.jpg",
+   "crops": [
+    {
+     "image": "images/292030/08.jpg",
+     "center": [
+      520,
+      300
+     ],
+     "width": 520,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🐺⚔🧙",
+    "difficulty": 3
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Espada de prata",
+     "Medalhão de lobo",
+     "Gwent"
+    ],
+    "difficulty": 3
+   },
+   "complete": {
+    "clue": "The Witcher 3: ____ ____",
+    "answer": "The Witcher 3: Wild Hunt",
+    "difficulty": 3
+   },
+   "silhouette": {
+    "cutout": "cutouts/witcher.png",
+    "difficulty": 2
+   },
+   "trailer_name": "The Witcher 3: Wild Hunt"
+  },
+  {
+   "id": "elden-ring",
+   "name": "Elden Ring",
+   "appid": 1245620,
+   "date": "2022-02-25",
+   "date_source": "https://en.wikipedia.org/wiki/Elden_Ring",
+   "reveal": "images/1245620/01.jpg",
+   "crops": [
+    {
+     "image": "images/1245620/07.jpg",
+     "center": [
+      1180,
+      250
+     ],
+     "width": 480,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "💍🌳⚔",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Maculados",
+     "Cavalo com chifres",
+     "Árvore dourada"
+    ],
+    "difficulty": 3
+   },
+   "complete": {
+    "clue": "Elden ____",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "skyrim",
+   "name": "Skyrim",
+   "full_name": "The Elder Scrolls V: Skyrim",
+   "appid": 489830,
+   "date": "2011-11-11",
+   "date_source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+   "reveal": "images/489830/01.jpg",
+   "crops": [
+    {
+     "image": "images/489830/01.jpg",
+     "center": [
+      500,
+      350
+     ],
+     "width": 560,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🐉🏹🦵",
+    "difficulty": 1
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Dragões",
+     "Grito Fus Ro Dah",
+     "Flecha no joelho"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "The Elder Scrolls V: ______",
+    "answer": "The Elder Scrolls V: Skyrim",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": "gta5",
+   "name": "GTA V",
+   "full_name": "Grand Theft Auto V",
+   "appid": 271590,
+   "date": "2013-09-17",
+   "date_source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+   "reveal": "images/271590/56.jpg",
+   "crops": [
+    {
+     "image": "images/271590/56.jpg",
+     "center": [
+      330,
+      420
+     ],
+     "width": 600,
+     "difficulty": 2
+    },
+    {
+     "image": "images/271590/72.jpg",
+     "center": [
+      1300,
+      500
+     ],
+     "width": 640,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🚗💰🔫",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Três protagonistas",
+     "Cidade de Los Santos",
+     "Michael, Franklin e Trevor"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "Grand _____ Auto V",
+    "answer": "Grand Theft Auto V",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "cyberpunk",
+   "name": "Cyberpunk 2077",
+   "appid": 1091500,
+   "date": "2020-12-10",
+   "date_source": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+   "reveal": "images/1091500/13.jpg",
+   "crops": [
+    {
+     "image": "images/1091500/25.jpg",
+     "center": [
+      1200,
+      450
+     ],
+     "width": 600,
+     "difficulty": 1
+    },
+    {
+     "image": "images/1091500/16.jpg",
+     "center": [
+      900,
+      860
+     ],
+     "width": 640,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🤖🌃🎸",
+    "difficulty": 2
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Futuro distópico",
+     "Ambientado em Night City",
+     "Keanu Reeves no elenco"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "Cyberpunk ____",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "spiderman",
+   "name": "Spider-Man",
+   "full_name": "Marvel's Spider-Man",
+   "appid": 1817070,
+   "date": "2018-09-07",
+   "date_source": "https://en.wikipedia.org/wiki/Marvel%27s_Spider-Man_(2018_video_game)",
+   "_note": "Entry is the 2018 PS4 game (Insomniac); screenshots are from Remastered (PC 2022), same game. Avoid the bottom corners: '(c) 2022 MARVEL' and 'Captured on PC' marks.",
+   "reveal": "images/1817070/02.jpg",
+   "crops": [
+    {
+     "image": "images/1817070/03.jpg",
+     "center": [
+      1180,
+      620
+     ],
+     "width": 460,
+     "difficulty": 1
+    },
+    {
+     "image": "images/1817070/01.jpg",
+     "center": [
+      500,
+      400
+     ],
+     "width": 600,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🕷🕸🗽",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Feito pela Insomniac",
+     "Ambientado em Nova York",
+     "Peter Parker"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "________ Spider-Man",
+    "answer": "Marvel's Spider-Man",
+    "difficulty": 2
+   },
+   "silhouette": {
+    "cutout": "cutouts/spiderman.png",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "hogwarts-legacy",
+   "name": "Hogwarts Legacy",
+   "appid": 990080,
+   "date": "2023-02-10",
+   "date_source": "https://en.wikipedia.org/wiki/Hogwarts_Legacy",
+   "reveal": "images/990080/02.jpg",
+   "crops": [
+    {
+     "image": "images/990080/01.jpg",
+     "center": [
+      1072,
+      600
+     ],
+     "width": 500,
+     "difficulty": 1
+    },
+    {
+     "image": "images/990080/05.jpg",
+     "center": [
+      780,
+      450
+     ],
+     "width": 600,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🧙🏰🪄",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Ambientado nos anos 1890",
+     "Hipogrifos e vassouras",
+     "Escola de magia"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "Hogwarts ______",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "the-last-of-us",
+   "name": "The Last of Us",
+   "appid": 1888930,
+   "date": "2013-06-14",
+   "date_source": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+   "_note": "Entry is the original game (PS3, 2013); screenshots are from the Part I remake (PS5 2022, PC 2023), same story and scenes. Part I screenshots carry a small 'CAPTURED ON PC' mark bottom right; 21 and 22 are ultrawide with text, do not use.",
+   "reveal": "images/1888930/03.jpg",
+   "crops": [
+    {
+     "image": "images/1888930/07.jpg",
+     "center": [
+      944,
+      560
+     ],
+     "width": 560,
+     "difficulty": 2
+    },
+    {
+     "image": "images/1888930/03.jpg",
+     "center": [
+      768,
+      624
+     ],
+     "width": 560,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🍄🧟🦒",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Viagem pelos EUA",
+     "Fungo Cordyceps",
+     "Joel e Ellie"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "The ____ of Us",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "ghost-of-tsushima",
+   "name": "Ghost of Tsushima",
+   "appid": 2215430,
+   "date": "2020-07-17",
+   "date_source": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima",
+   "reveal": "images/2215430/06.jpg",
+   "crops": [
+    {
+     "image": "images/2215430/04.jpg",
+     "center": [
+      720,
+      450
+     ],
+     "width": 600,
+     "difficulty": 1
+    },
+    {
+     "image": "images/2215430/07.jpg",
+     "center": [
+      1300,
+      500
+     ],
+     "width": 640,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🗾🍃👻",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "O vento guia o caminho",
+     "Invasão mongol de 1274",
+     "Samurai Jin Sakai"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Ghost of ________",
+    "difficulty": 2
+   },
+   "silhouette": {
+    "cutout": "cutouts/tsushima.png",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "black-myth-wukong",
+   "name": "Black Myth: Wukong",
+   "appid": 2358720,
+   "date": "2024-08-20",
+   "date_source": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong",
+   "reveal": "images/2358720/06.jpg",
+   "crops": [
+    {
+     "image": "images/2358720/04.jpg",
+     "center": [
+      1000,
+      600
+     ],
+     "width": 650,
+     "difficulty": 2
+    },
+    {
+     "image": "images/2358720/05.jpg",
+     "center": [
+      560,
+      600
+     ],
+     "width": 650,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🖤🐒☁",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Estúdio chinês",
+     "Baseado em Jornada ao Oeste",
+     "Macaco com bastão"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Black Myth: ______",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "re4-remake",
+   "name": "Resident Evil 4 Remake",
+   "appid": 2050650,
+   "date": "2023-03-24",
+   "date_source": "https://en.wikipedia.org/wiki/Resident_Evil_4_(2023_video_game)",
+   "_note": "Entry is the 2023 remake (Steam app 2050650 is the remake); the original Resident Evil 4 is from 2005 and is not this entry.",
+   "reveal": "images/2050650/09.jpg",
+   "crops": [
+    {
+     "image": "images/2050650/15.jpg",
+     "center": [
+      680,
+      330
+     ],
+     "width": 520,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🧟👧🪓",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Vila rural na Espanha",
+     "Filha do presidente",
+     "Leon S. Kennedy"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "Resident ____ 4 Remake",
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/re4.png",
+    "difficulty": 2
+   },
+   "trailer_name": "Resident Evil 4"
+  },
+  {
+   "id": "sekiro",
+   "name": "Sekiro",
+   "appid": 814380,
+   "date": "2019-03-22",
+   "date_source": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice",
+   "reveal": "images/814380/02.jpg",
+   "crops": [
+    {
+     "image": "images/814380/05.jpg",
+     "center": [
+      700,
+      700
+     ],
+     "width": 640,
+     "difficulty": 2
+    },
+    {
+     "image": "images/814380/04.jpg",
+     "center": [
+      1400,
+      600
+     ],
+     "width": 640,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🥷🦾⚔",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Japão da era Sengoku",
+     "Braço protético",
+     "Lobo de um braço só"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Sekiro: _______ Die Twice",
+    "answer": "Sekiro: Shadows Die Twice",
+    "difficulty": 3
+   },
+   "silhouette": {
+    "cutout": "cutouts/sekiro.png",
+    "difficulty": 3
+   },
+   "trailer_name": "Sekiro: Shadows Die Twice"
+  },
+  {
+   "id": "dark-souls-3",
+   "name": "Dark Souls III",
+   "appid": 374320,
+   "date": "2016-03-24",
+   "date_source": "https://en.wikipedia.org/wiki/Dark_Souls_III",
+   "_note": "First release was Japan (PS4, Xbox One) on 2016-03-24; worldwide 2016-04-12.",
+   "reveal": "images/374320/01.jpg",
+   "crops": [
+    {
+     "image": "images/374320/01.jpg",
+     "center": [
+      860,
+      220
+     ],
+     "width": 600,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "💀🔥⚔",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Fogueiras",
+     "Frascos de Estus",
+     "Reino de Lothric"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Dark _____ III",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "bg3",
+   "name": "Baldur's Gate 3",
+   "appid": 1086940,
+   "date": "2023-08-03",
+   "date_source": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3",
+   "_note": "Full release on Windows; early access began in October 2020.",
+   "reveal": "images/1086940/03.jpg",
+   "crops": [
+    {
+     "image": "images/1086940/04.jpg",
+     "center": [
+      560,
+      760
+     ],
+     "width": 560,
+     "difficulty": 2
+    },
+    {
+     "image": "images/1086940/06.jpg",
+     "center": [
+      1120,
+      260
+     ],
+     "width": 600,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🎲🐙🧠",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Regras de D&D",
+     "Girino no cérebro",
+     "Devoradores de Mentes"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Baldur's ____ 3",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "fallout4",
+   "name": "Fallout 4",
+   "appid": 377160,
+   "date": "2015-11-10",
+   "date_source": "https://en.wikipedia.org/wiki/Fallout_4",
+   "reveal": "images/377160/01.jpg",
+   "crops": [
+    {
+     "image": "images/377160/10.jpg",
+     "center": [
+      880,
+      420
+     ],
+     "width": 760,
+     "difficulty": 1
+    },
+    {
+     "image": "images/377160/03.jpg",
+     "center": [
+      960,
+      560
+     ],
+     "width": 600,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "☢🐶🤖",
+    "difficulty": 1
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Boston pós-apocalíptica",
+     "Cão chamado Dogmeat",
+     "Vault 111"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "_______ 4",
+    "difficulty": 2
+   },
+   "silhouette": {
+    "cutout": "cutouts/fallout4.png",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "hl2",
+   "name": "Half-Life 2",
+   "appid": 220,
+   "date": "2004-11-16",
+   "date_source": "https://en.wikipedia.org/wiki/Half-Life_2",
+   "reveal": "images/220/10.jpg",
+   "crops": [
+    {
+     "image": "images/220/02.jpg",
+     "center": [
+      1060,
+      400
+     ],
+     "width": 600,
+     "difficulty": 2
+    },
+    {
+     "image": "images/220/01.jpg",
+     "center": [
+      1200,
+      700
+     ],
+     "width": 600,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🦀👓🧪",
+    "difficulty": 3
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Pé de cabra",
+     "City 17",
+     "Gordon Freeman"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "l4d2",
+   "name": "Left 4 Dead 2",
+   "appid": 550,
+   "date": "2009-11-17",
+   "date_source": "https://en.wikipedia.org/wiki/Left_4_Dead_2",
+   "reveal": "images/550/01.jpg",
+   "crops": [
+    {
+     "image": "images/550/16.jpg",
+     "center": [
+      774,
+      520
+     ],
+     "width": 720,
+     "difficulty": 2
+    },
+    {
+     "image": "images/550/14.jpg",
+     "center": [
+      1280,
+      560
+     ],
+     "width": 780,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🧟🤡🔫",
+    "difficulty": 2
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Quatro sobreviventes",
+     "Começa em Savannah",
+     "Final em Nova Orleans"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Left 4 ____ 2",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "pubg",
+   "name": "PUBG",
+   "full_name": "PUBG: Battlegrounds",
+   "appid": 578080,
+   "date": "2017-12-20",
+   "date_source": "https://en.wikipedia.org/wiki/PUBG:_Battlegrounds",
+   "_note": "1.0 full release on Windows; early access began 2017-03-23.",
+   "reveal": "images/578080/01.jpg",
+   "crops": [
+    {
+     "image": "images/578080/04.jpg",
+     "center": [
+      800,
+      560
+     ],
+     "width": 600,
+     "difficulty": 1
+    },
+    {
+     "image": "images/578080/16.jpg",
+     "center": [
+      640,
+      560
+     ],
+     "width": 600,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🪂🍳🍗",
+    "difficulty": 1
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Cem jogadores",
+     "Zona azul se fechando",
+     "Mapa Erangel"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "PUBG: _____________",
+    "answer": "PUBG: Battlegrounds",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "batman-ak",
+   "name": "Batman: Arkham Knight",
+   "appid": 208650,
+   "date": "2015-06-23",
+   "date_source": "https://en.wikipedia.org/wiki/Batman:_Arkham_Knight",
+   "reveal": "images/208650/05.jpg",
+   "crops": [
+    {
+     "image": "images/208650/07.jpg",
+     "center": [
+      1080,
+      400
+     ],
+     "width": 560,
+     "difficulty": 2
+    },
+    {
+     "image": "images/208650/09.jpg",
+     "center": [
+      852,
+      398
+     ],
+     "width": 720,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🦇🚗🌧",
+    "difficulty": 1
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Batmóvel vira tanque",
+     "Vilão: Espantalho",
+     "Depois de Arkham City"
+    ],
+    "difficulty": 2
+   },
+   "complete": {
+    "clue": "Batman: Arkham ______",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "terraria",
+   "name": "Terraria",
+   "appid": 105600,
+   "date": "2011-05-16",
+   "date_source": "https://en.wikipedia.org/wiki/Terraria",
+   "reveal": "images/105600/01.jpg",
+   "crops": [
+    {
+     "image": "images/105600/01.jpg",
+     "center": [
+      667,
+      320
+     ],
+     "width": 560,
+     "difficulty": 1
+    },
+    {
+     "image": "images/105600/01.jpg",
+     "center": [
+      1020,
+      190
+     ],
+     "width": 512,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "⛏🌳🧟",
+    "difficulty": 2
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Mundo 2D gerado ao acaso",
+     "Cavar e construir",
+     "Chefe Moon Lord"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "hades",
+   "name": "Hades",
+   "appid": 1145360,
+   "date": "2020-09-17",
+   "date_source": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+   "_note": "Early access since December 2018; date is the 1.0 release.",
+   "reveal": "images/1145360/02.jpg",
+   "crops": [
+    {
+     "image": "images/1145360/02.jpg",
+     "center": [
+      896,
+      220
+     ],
+     "width": 620,
+     "difficulty": 2
+    },
+    {
+     "image": "images/1145360/06.jpg",
+     "center": [
+      660,
+      620
+     ],
+     "width": 700,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🔥💀🐕",
+    "difficulty": 3
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Mitologia grega",
+     "Fugir do submundo",
+     "Filho do deus dos mortos"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "cuphead",
+   "name": "Cuphead",
+   "appid": 268910,
+   "date": "2017-09-29",
+   "date_source": "https://en.wikipedia.org/wiki/Cuphead",
+   "reveal": "images/268910/09.jpg",
+   "crops": [
+    {
+     "image": "images/268910/10.jpg",
+     "center": [
+      288,
+      560
+     ],
+     "width": 480,
+     "difficulty": 1
+    },
+    {
+     "image": "images/268910/02.jpg",
+     "center": [
+      944,
+      200
+     ],
+     "width": 620,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "☕😈🎲",
+    "difficulty": 2
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Estilo desenho anos 1930",
+     "Aposta perdida pro Diabo",
+     "Irmão Mugman"
+    ],
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/cuphead.png",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": "celeste",
+   "name": "Celeste",
+   "appid": 504230,
+   "date": "2018-01-25",
+   "date_source": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+   "reveal": "images/504230/09.jpg",
+   "crops": [
+    {
+     "image": "images/504230/03.jpg",
+     "center": [
+      1400,
+      500
+     ],
+     "width": 700,
+     "difficulty": 2
+    },
+    {
+     "image": "images/504230/05.jpg",
+     "center": [
+      920,
+      400
+     ],
+     "width": 760,
+     "difficulty": 3
+    }
+   ],
+   "emoji": {
+    "clue": "🏔🍓👧",
+    "difficulty": 2
+   },
+   "novowels": 3,
+   "clues": {
+    "lines": [
+     "Escalar uma montanha",
+     "Morangos para coletar",
+     "Protagonista Madeline"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "undertale",
+   "name": "Undertale",
+   "appid": 391540,
+   "date": "2015-09-15",
+   "date_source": "https://en.wikipedia.org/wiki/Undertale",
+   "reveal": "images/391540/03.jpg",
+   "crops": [
+    {
+     "image": "images/391540/06.jpg",
+     "center": [
+      330,
+      300
+     ],
+     "width": 300,
+     "difficulty": 1
+    },
+    {
+     "image": "images/391540/03.jpg",
+     "center": [
+      270,
+      120
+     ],
+     "width": 300,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "❤🐐💀",
+    "difficulty": 3
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Criança cai no subsolo",
+     "Dá pra zerar sem matar",
+     "Esqueletos Sans e Papyrus"
+    ],
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "fall-guys",
+   "name": "Fall Guys",
+   "appid": 1097150,
+   "date": "2020-08-04",
+   "date_source": "https://en.wikipedia.org/wiki/Fall_Guys",
+   "reveal": "images/1097150/06.jpg",
+   "crops": [
+    {
+     "image": "images/1097150/04.jpg",
+     "center": [
+      950,
+      640
+     ],
+     "width": 600,
+     "difficulty": 1
+    },
+    {
+     "image": "images/1097150/01.jpg",
+     "center": [
+      608,
+      300
+     ],
+     "width": 700,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🫘👑🏃",
+    "difficulty": 1
+   },
+   "novowels": 1,
+   "clues": {
+    "lines": [
+     "Corrida de obstáculos",
+     "Coroa para quem vence",
+     "Bonecos que parecem jujuba"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "____ Guys",
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/fallguys.png",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "palworld",
+   "name": "Palworld",
+   "appid": 1623730,
+   "date": "2026-07-10",
+   "date_source": "https://en.wikipedia.org/wiki/Palworld",
+   "_note": "Early access launched 2024-01-19; Wikipedia (checked 2026-11-28) says the full 1.0 release came out 2026-07-10, used here.",
+   "reveal": "images/1623730/01.jpg",
+   "crops": [
+    {
+     "image": "images/1623730/01.jpg",
+     "center": [
+      944,
+      400
+     ],
+     "width": 700,
+     "difficulty": 1
+    },
+    {
+     "image": "images/1623730/09.jpg",
+     "center": [
+      960,
+      330
+     ],
+     "width": 700,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🐑🔫🐒",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Capturar criaturas",
+     "Criaturas trabalham na base",
+     "Criaturas com armas de fogo"
+    ],
+    "difficulty": 1
+   },
+   "silhouette": {
+    "cutout": "cutouts/palworld.png",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": "sims4",
+   "name": "The Sims 4",
+   "appid": 1222670,
+   "date": "2014-09-02",
+   "date_source": "https://en.wikipedia.org/wiki/The_Sims_4",
+   "reveal": "images/1222670/02.jpg",
+   "crops": [
+    {
+     "image": "images/1222670/05.jpg",
+     "center": [
+      1140,
+      400
+     ],
+     "width": 520,
+     "difficulty": 1
+    },
+    {
+     "image": "images/1222670/01.jpg",
+     "center": [
+      1080,
+      330
+     ],
+     "width": 500,
+     "difficulty": 2
+    }
+   ],
+   "emoji": {
+    "clue": "🏠👪💎",
+    "difficulty": 1
+   },
+   "novowels": 2,
+   "clues": {
+    "lines": [
+     "Simulador de vida",
+     "Crie e controle pessoas",
+     "Construa a casa dos sonhos"
+    ],
+    "difficulty": 1
+   },
+   "complete": {
+    "clue": "The ____ 4",
+    "difficulty": 1
+   }
+  }
+ ]
+}

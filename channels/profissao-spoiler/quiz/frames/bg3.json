@@ -1,0 +1,470 @@
+{
+ "sources": [
+  {
+   "id": "okFSR8CCOPY",
+   "channel": "IGN",
+   "title": "Baldur's Gate 3 - Gameplay Trailer | State of Play 2023",
+   "duration": 98.0
+  },
+  {
+   "id": "UgTFtD2sHdE",
+   "channel": "PlayStation",
+   "title": "Baldur's Gate 3 - Reveal Trailer | PS5 Games",
+   "duration": 108.0
+  },
+  {
+   "id": "1T22wNvoNiU",
+   "channel": "GameSpot",
+   "title": "Baldur's Gate 3 Official Launch Trailer",
+   "duration": 106.0
+  },
+  {
+   "id": "o_1WL8B8DBU",
+   "channel": "PlayStation Brasil",
+   "title": "Baldur's Gate 3 - Reveal Trailer | PS5",
+   "duration": 108.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/1086940/tr-okFSR8CCOPY-0031.jpg",
+   "source": "okFSR8CCOPY",
+   "t": 31,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      848,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1264,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-UgTFtD2sHdE-0022.jpg",
+   "source": "UgTFtD2sHdE",
+   "t": 22,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      1090
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-UgTFtD2sHdE-0090.jpg",
+   "source": "UgTFtD2sHdE",
+   "t": 90,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      928,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-UgTFtD2sHdE-0031.jpg",
+   "source": "UgTFtD2sHdE",
+   "t": 31,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      844,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0064.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 64,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0021.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 21,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1600,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0058.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 58,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0034.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 34,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2020,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0080.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 80,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1016,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      888
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0052.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 52,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1688,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0076.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 76,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1170,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      898
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0045.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 45,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      770
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0068.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 68,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1866,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      450
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/1086940/tr-1T22wNvoNiU-0017.jpg",
+   "source": "1T22wNvoNiU",
+   "t": 17,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2020,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

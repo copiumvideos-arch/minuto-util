@@ -348,6 +348,31 @@ came out or have a confirmed date coming (a launch, a beta, an early access). Pr
 sections, trailers and an angle prompt in place of `{ANGLE}` in writer.md). No channel uses one now; Profissão Spoiler's
 "História dos games" was dropped on 2026-11-06.
 
+### Quiz channel (Profissão Spoiler since 2026-11-28)
+
+A channel with a `quiz` block in its config renders a "guess the game" quiz instead of a narrated script: no
+writer, no voice, no Gemini. Each video is one format (the owner's rule), and the runs take `quiz.formats` in
+order: `crop` (a tight crop that zooms out to the whole picture), `novowels`, `emoji`, `clues`, `complete`,
+`silhouette`, `versus`. `/novo emoji` on Telegram makes a quiz of that format now. Review mode does not apply.
+
+- `cloud next` records the run with the article `quiz-<format>` and the topic `quiz.topic`; `make` runs
+  `src/MinutoUtil.Core/Quiz/QuizRun.cs`, which calls `tools/quiz/build_quiz.py` (picks the rounds from
+  `<quiz.folder>/catalog.json`) and `tools/quiz/make_quiz.py` (renders the video with synthesized sound effects
+  and an original lo-fi bed, so nothing can be claimed). The run folder gets the usual `video.mp4`,
+  `metadata.json` (title, the call to comment, credits of every trailer and Steam page), `thumbnail.jpg` (the
+  cover) and `contact-sheet.png` (every clue next to its reveal), so review, Publicar and Refazer work as before.
+- Pictures never repeat: `quiz-used.json` in the channel's state folder lists every picture a video showed, and
+  the builder skips them. A re-render of a folder keeps its `quiz.json`.
+- The pictures (Steam screenshots, frames of official trailers, character cutouts) are about 500 MB, so they are
+  not in git: they are `quiz-assets.tar` in the release `quiz-assets-<n>`, with `n` in
+  `<quiz.folder>/assets-version.txt`; render.yml downloads and caches it. The catalog and `frames/<game>.json`
+  (which frames and crops each trailer gave) are in git.
+- Adding pictures, on the PC, in the quiz folder: `uv run --script ../../../tools/quiz/fetch_steam.py --out images <appid>`,
+  `uv run --script ../../../tools/quiz/harvest.py --catalog catalog.json <game id>` (official channels only, up
+  to 1440p; it writes a review sheet `frames/<id>.jpg`, then `--drop <numbers>` removes bad frames), new entries
+  in `catalog.json` (launch dates from Wikipedia with the source). Then publish the pictures again:
+  `tar -cf quiz-assets.tar images cutouts`, bump `assets-version.txt`, `gh release create quiz-assets-<n> quiz-assets.tar`.
+
 ## Cloud runs (no PC needed)
 
 The public GitHub repository `copiumvideos-arch/minuto-util` renders and publishes on its own (public: unlimited

@@ -1,0 +1,546 @@
+{
+ "sources": [
+  {
+   "id": "JSRtYpNRoN0",
+   "channel": "Bethesda Softworks",
+   "title": "The Elder Scrolls V: Skyrim - Official Trailer",
+   "duration": 174.0
+  },
+  {
+   "id": "5xwboyafbwc",
+   "channel": "Bethesda Softworks",
+   "title": "The Elder Scrolls V: Skyrim - Demo Part 1",
+   "duration": 533.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0087.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 87,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0078.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 78,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1348,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0072.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 72,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      450
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0091.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 91,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      834
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0056.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 56,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      624
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0110.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 110,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1634,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0101.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 101,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1264,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0021.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 21,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      624
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      340,
+      514
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0067.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 67,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-JSRtYpNRoN0-0124.jpg",
+   "source": "JSRtYpNRoN0",
+   "t": 124,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2188,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0148.jpg",
+   "source": "5xwboyafbwc",
+   "t": 148,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1520,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1264,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0207.jpg",
+   "source": "5xwboyafbwc",
+   "t": 207,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1866,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1600,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0108.jpg",
+   "source": "5xwboyafbwc",
+   "t": 108,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      512,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1516,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0188.jpg",
+   "source": "5xwboyafbwc",
+   "t": 188,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      512,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      448
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      450
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0297.jpg",
+   "source": "5xwboyafbwc",
+   "t": 297,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1054,
+      976
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0356.jpg",
+   "source": "5xwboyafbwc",
+   "t": 356,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      680,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1866,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/489830/tr-5xwboyafbwc-0364.jpg",
+   "source": "5xwboyafbwc",
+   "t": 364,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1688,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      844,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

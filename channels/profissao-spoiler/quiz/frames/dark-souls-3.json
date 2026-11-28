@@ -1,0 +1,578 @@
+{
+ "sources": [
+  {
+   "id": "cWBwFhUv1-8",
+   "channel": "PlayStation",
+   "title": "Dark Souls III – Launch Trailer | PS4",
+   "duration": 178.0
+  },
+  {
+   "id": "_zDZYrIUgKE",
+   "channel": "Bandai Namco Entertainment America",
+   "title": "Dark Souls III - Opening Cinematic Trailer | PS4, XB1, PC",
+   "duration": 216.0
+  }
+ ],
+ "frames": [
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0046.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 46,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1750,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      706
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0111.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 111,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1016,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      1982,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      2272,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0096.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 96,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      760,
+      1026
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0059.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 59,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0066.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 66,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1180,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0078.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 78,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      848,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      1064
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1768,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0028.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 28,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1016,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1852,
+      578
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0105.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 105,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1856,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      822,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      760,
+      194
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0074.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 74,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      772
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      256,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0126.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 126,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1520,
+      516
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      590,
+      272
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      1154
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0135.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 135,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1352,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      1152
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1264,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0090.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 90,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1184,
+      900
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      2098,
+      712
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1432,
+      258
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-cWBwFhUv1-8-0082.jpg",
+   "source": "cWBwFhUv1-8",
+   "t": 82,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1016,
+      1028
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      822,
+      360
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1852,
+      1218
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0016.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 16,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      358,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1012,
+      386
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0140.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 140,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      474,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      1096,
+      322
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0127.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 127,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1982,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    },
+    {
+     "center": [
+      592,
+      834
+     ],
+     "width": 512,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0158.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 158,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      2024,
+      644
+     ],
+     "width": 1024,
+     "difficulty": 1
+    },
+    {
+     "center": [
+      706,
+      800
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0107.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 107,
+   "text": false,
+   "crops": [
+    {
+     "center": [
+      1054,
+      536
+     ],
+     "width": 716,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "image": "images/374320/tr-_zDZYrIUgKE-0044.jpg",
+   "source": "_zDZYrIUgKE",
+   "t": 44,
+   "text": true,
+   "crops": [
+    {
+     "center": [
+      1184,
+      388
+     ],
+     "width": 1024,
+     "difficulty": 1
+    }
+   ]
+  }
+ ]
+}
