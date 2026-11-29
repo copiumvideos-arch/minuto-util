@@ -22,10 +22,13 @@
   "witcher3"
  ],
  "images": [
+  "images/105600/11.jpg",
   "images/105600/tr-6nUvWkD8rAE-0044.jpg",
   "images/1086940/14.jpg",
   "images/1091500/16.jpg",
+  "images/1091500/tr-8X2kIfS6fb8-0018.jpg",
   "images/1097150/05.jpg",
+  "images/1097150/tr-AyADwdiW7rQ-0006.jpg",
   "images/1097150/tr-AyADwdiW7rQ-0033.jpg",
   "images/1145360/11.jpg",
   "images/1174180/tr-eaW0tYpxyp0-0063.jpg",
@@ -33,25 +36,32 @@
   "images/1245620/tr-E3Huy2cdih0-0075.jpg",
   "images/1593500/tr-gOE2BVRCUkM-0192.jpg",
   "images/1817070/tr-q4GdJVvdxss-0006.jpg",
+  "images/1888930/11.jpg",
   "images/2050650/tr-wlP02yvRLxA-0154.jpg",
+  "images/2050650/tr-wlP02yvRLxA-0196.jpg",
   "images/2050650/tr-wlP02yvRLxA-0251.jpg",
   "images/208650/tr-QCcKyxX15e4-0063.jpg",
   "images/220/02.jpg",
   "images/271590/tr-N-xHcvug3WI-0126.jpg",
+  "images/292030/tr-YdHc3JZixRY-0110.jpg",
   "images/292030/tr-YdHc3JZixRY-0155.jpg",
   "images/374320/tr-cWBwFhUv1-8-0082.jpg",
   "images/377160/03.jpg",
+  "images/377160/16.jpg",
   "images/377160/tr-DIneiOpuS2M-0027.jpg",
   "images/391540/03.jpg",
   "images/413150/tr-8A7A1X1TVNc-0057.jpg",
   "images/489830/08.jpg",
+  "images/489830/tr-JSRtYpNRoN0-0091.jpg",
   "images/550/tr-N1shYxPdGB8-0047.jpg",
   "images/620/tr-A88YiZdXugA-0087.jpg",
   "images/730/tr-nSE38xjMLqE-0034.jpg",
   "images/814380/tr-rXMX4YJ7Lks-0059.jpg",
+  "images/814380/tr-rXMX4YJ7Lks-0118.jpg",
   "images/945360/04.jpg",
   "images/945360/tr-9pyYq9lpjls-0011.jpg",
-  "images/990080/04.jpg"
+  "images/990080/04.jpg",
+  "images/990080/tr-1O6Qstncpnc-0117.jpg"
  ],
  "emoji": [
   "among-us",
@@ -64,5 +74,17 @@
   "re4-remake",
   "sims4",
   "skyrim"
+ ],
+ "clues": [
+  "cyberpunk",
+  "fall-guys",
+  "fallout4",
+  "hogwarts-legacy",
+  "re4-remake",
+  "sekiro",
+  "skyrim",
+  "terraria",
+  "the-last-of-us",
+  "witcher3"
  ]
 }
