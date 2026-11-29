@@ -5,12 +5,12 @@
   "topic": "Quiz",
   "trend": null,
   "portugueseArticle": null,
-  "status": "review",
+  "status": "published",
   "title": "Você reconhece o JOGO pelos EMOJIS?",
-  "youTubeUrl": null,
-  "tikTokPublishId": null,
-  "tikTokSentAt": null,
-  "tikTokChecked": false,
+  "youTubeUrl": "https://youtube.com/shorts/Ifcg70XrDWM",
+  "tikTokPublishId": "zernio:6b0b716e353adf77e43ea782",
+  "tikTokSentAt": "2026-11-29T00:27:28.9783747+00:00",
+  "tikTokChecked": true,
   "note": null,
-  "updatedAt": "2026-11-29T00:16:43.5237615+00:00"
+  "updatedAt": "2026-11-29T00:27:28.9827207+00:00"
 }
