@@ -1,0 +1,42 @@
+{
+  "date": "20261202",
+  "sentAt": "2026-12-02T06:18:27.7363835+00:00",
+  "ideas": [
+    {
+      "article": "War of the Emboabas",
+      "year": 1708,
+      "topic": "Conflitos coloniais",
+      "trend": "Restauração da Independência",
+      "portugueseArticle": "Guerra dos Emboabas",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Carandiru massacre",
+      "year": 1992,
+      "topic": "Violência e justiça",
+      "trend": "PF anuncia ‘força-tarefa’ sul-americana para combate ao crime organizado",
+      "portugueseArticle": "Massacre do Carandiru",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "São Paulo Railway Company",
+      "year": 1854,
+      "topic": "Infraestrutura",
+      "trend": "Vale mira o futuro no cobre",
+      "portugueseArticle": "São Paulo Railway",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Rio Branco Law",
+      "year": 1871,
+      "topic": "Direitos humanos",
+      "trend": "INSS eleva exigências a partir de 2027",
+      "portugueseArticle": "Lei do Ventre Livre",
+      "date": null,
+      "status": null
+    }
+  ]
+}
