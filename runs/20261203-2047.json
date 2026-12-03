@@ -1,0 +1,16 @@
+{
+  "tag": "20261203-2047",
+  "article": "Grande Seca",
+  "year": 1877,
+  "topic": "Grandes desastres",
+  "trend": null,
+  "portugueseArticle": null,
+  "status": "failed",
+  "title": null,
+  "youTubeUrl": null,
+  "tikTokPublishId": null,
+  "tikTokSentAt": null,
+  "tikTokChecked": false,
+  "note": "run failed: InvalidOperationException: No usable pictures were found; nothing to render.",
+  "updatedAt": "2026-12-03T20:49:25.0474546+00:00"
+}
