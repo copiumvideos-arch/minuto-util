@@ -1,0 +1,51 @@
+{
+  "date": "20261203",
+  "sentAt": "2026-12-03T10:52:12.6828454+00:00",
+  "ideas": [
+    {
+      "article": "Praieira revolt",
+      "year": 1848,
+      "topic": "Império",
+      "trend": "PEC da Segurança",
+      "portugueseArticle": "Revolução Praieira",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Institutional Act Number Five",
+      "year": 1968,
+      "topic": "Segurança",
+      "trend": "PEC da Segurança",
+      "portugueseArticle": "Ato Institucional n.º 5",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Plano Real",
+      "year": 1994,
+      "topic": "Economia",
+      "trend": "Efeito Trabuco? Por que economistas estão mais otimistas",
+      "portugueseArticle": "Plano Real",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Diretas Já",
+      "year": 1984,
+      "topic": "Democracia",
+      "trend": "Lula decide deixar indicação ao STF",
+      "portugueseArticle": "Diretas Já",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "São Paulo Revolt of 1924",
+      "year": 1924,
+      "topic": "Revoltas",
+      "trend": "Rebelião militar",
+      "portugueseArticle": "Revolta Paulista de 1924",
+      "date": null,
+      "status": null
+    }
+  ]
+}
