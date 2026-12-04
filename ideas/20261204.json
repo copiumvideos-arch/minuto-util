@@ -1,0 +1,87 @@
+{
+  "date": "20261204",
+  "sentAt": "2026-12-04T17:35:43.189097+00:00",
+  "ideas": [
+    {
+      "article": "Battle of Rio de Janeiro",
+      "year": 1711,
+      "topic": "Invasões Coloniais",
+      "trend": "baía de guanabara",
+      "portugueseArticle": "Batalha do Rio de Janeiro (1711)",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Mascates",
+      "year": 1710,
+      "topic": "Revoltas Coloniais",
+      "trend": "pernambuco",
+      "portugueseArticle": "Guerra dos Mascates",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Platine War",
+      "year": 1851,
+      "topic": "Guerras do Império",
+      "trend": "cúpula do Mercosul e Argentina",
+      "portugueseArticle": "Guerra do Prata",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Encilhamento",
+      "year": 1889,
+      "topic": "Primeira República",
+      "trend": "crise financeira e bancos",
+      "portugueseArticle": "Crise do encilhamento",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Treaty of Madrid (13 January 1750)",
+      "year": 1750,
+      "topic": "Fronteiras do Brasil",
+      "trend": "diplomacia sul-americana",
+      "portugueseArticle": "Tratado de Madrid (1750)",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Balaiada",
+      "year": 1838,
+      "topic": "Revoltas Regenciais",
+      "trend": "desigualdade e pobreza",
+      "portugueseArticle": "Balaiada",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1958 FIFA World Cup final",
+      "year": 1958,
+      "topic": "Futebol Brasileiro",
+      "trend": "futebol e títulos históricos",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1958",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Eusébio de Queirós Law",
+      "year": 1850,
+      "topic": "Império do Brasil",
+      "trend": "STF e legislação brasileira",
+      "portugueseArticle": "Lei Eusébio de Queirós",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Serra Pelada",
+      "year": 1980,
+      "topic": "Brasil Contemporâneo",
+      "trend": "busca por riqueza e corrida do ouro",
+      "portugueseArticle": "Serra Pelada",
+      "date": null,
+      "status": null
+    }
+  ]
+}
