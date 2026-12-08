@@ -1,0 +1,60 @@
+{
+  "date": "20261208",
+  "sentAt": "2026-12-08T21:00:55.4680888+00:00",
+  "ideas": [
+    {
+      "article": "Encilhamento",
+      "year": 1890,
+      "topic": "Economia",
+      "trend": "Bolsa em queda e pacote fiscal",
+      "portugueseArticle": "Crise do encilhamento",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Jogo do bicho",
+      "year": 1892,
+      "topic": "Cultura popular",
+      "trend": "Debate sobre regulação de bets",
+      "portugueseArticle": "Jogo do bicho",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Serra Pelada",
+      "year": 1980,
+      "topic": "História do Norte",
+      "trend": "Corrida pelo ouro e economia",
+      "portugueseArticle": "Serra Pelada",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1958 FIFA World Cup final",
+      "year": 1958,
+      "topic": "Futebol",
+      "trend": "Interesse por futebol e Seleção Brasileira",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1958",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "António Raposo Tavares",
+      "year": 1648,
+      "topic": "Expedições",
+      "trend": "Mapeamento do território brasileiro",
+      "portugueseArticle": "Raposo Tavares",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Irineu Evangelista de Sousa, Viscount of Mauá",
+      "year": 1854,
+      "topic": "Grandes nomes",
+      "trend": "Emissão de títulos públicos e investimentos",
+      "portugueseArticle": "Irineu Evangelista de Sousa",
+      "date": null,
+      "status": null
+    }
+  ]
+}
