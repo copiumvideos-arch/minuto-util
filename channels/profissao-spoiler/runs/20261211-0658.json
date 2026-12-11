@@ -1,0 +1,16 @@
+{
+  "tag": "20261211-0658",
+  "article": "quiz-versus",
+  "year": null,
+  "topic": "Quiz",
+  "trend": null,
+  "portugueseArticle": null,
+  "status": "failed",
+  "title": null,
+  "youTubeUrl": null,
+  "tikTokPublishId": null,
+  "tikTokSentAt": null,
+  "tikTokChecked": false,
+  "note": "run failed: ToolException: 'uv' exited with 1: Traceback (most recent call last):",
+  "updatedAt": "2026-12-11T06:59:18.8741946+00:00"
+}
