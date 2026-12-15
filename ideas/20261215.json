@@ -1,0 +1,42 @@
+{
+  "date": "20261215",
+  "sentAt": "2026-12-15T05:53:21.9874965+00:00",
+  "ideas": [
+    {
+      "article": "Night of Agony",
+      "year": 1823,
+      "topic": "Brasil Império",
+      "trend": "Tensões entre Congresso e Executivo",
+      "portugueseArticle": "Noite da agonia",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Quebra–Quilos revolt",
+      "year": 1874,
+      "topic": "Revoltas populares",
+      "trend": "Greves e mobilizações populares",
+      "portugueseArticle": "Revolta do Quebra-Quilos",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Emboabas",
+      "year": 1707,
+      "topic": "Ciclo do ouro",
+      "trend": "Disputas territoriais e riquezas minerais",
+      "portugueseArticle": "Guerra dos Emboabas",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Tropicália",
+      "year": 1968,
+      "topic": "Cultura e resistência",
+      "trend": "Novas versões de clássicos da MPB",
+      "portugueseArticle": "Tropicália",
+      "date": null,
+      "status": null
+    }
+  ]
+}
