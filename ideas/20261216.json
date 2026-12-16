@@ -1,0 +1,60 @@
+{
+  "date": "20261216",
+  "sentAt": "2026-12-16T04:01:46.9189449+00:00",
+  "ideas": [
+    {
+      "article": "Retreat from Laguna",
+      "year": 1867,
+      "topic": "Guerra do Paraguai",
+      "trend": "exército brasileiro",
+      "portugueseArticle": "Retirada da Laguna",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Earth Summit",
+      "year": 1992,
+      "topic": "Meio Ambiente",
+      "trend": "G20",
+      "portugueseArticle": "Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1994 FIFA World Cup final",
+      "year": 1994,
+      "topic": "Futebol",
+      "trend": "Copa Libertadores da América de 2027",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1994",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Praieira revolt",
+      "year": 1848,
+      "topic": "Revoltas no Império",
+      "trend": "História do Brasil",
+      "portugueseArticle": "Revolução Praieira",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Barbarians",
+      "year": 1683,
+      "topic": "Brasil Colônia",
+      "trend": "Raoni Metuktire",
+      "portugueseArticle": "Guerra dos Bárbaros",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Federalist Revolution",
+      "year": 1893,
+      "topic": "República Velha",
+      "trend": "História do Brasil",
+      "portugueseArticle": "Revolução Federalista",
+      "date": null,
+      "status": null
+    }
+  ]
+}
