@@ -1,0 +1,69 @@
+{
+  "date": "20261219",
+  "sentAt": "2026-12-19T14:50:20.0161465+00:00",
+  "ideas": [
+    {
+      "article": "Plano Real",
+      "year": 1994,
+      "topic": "Economia",
+      "trend": "estagflação",
+      "portugueseArticle": "Plano Real",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Serra Pelada",
+      "year": 1980,
+      "topic": "Grandes descobertas",
+      "trend": "manaus",
+      "portugueseArticle": "Serra Pelada",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Emboabas",
+      "year": 1707,
+      "topic": "Conflitos coloniais",
+      "trend": "disputas por recursos",
+      "portugueseArticle": "Guerra dos Emboabas",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Quebra–Quilos revolt",
+      "year": 1874,
+      "topic": "Revoltas populares",
+      "trend": "impostos e medidas oficiais",
+      "portugueseArticle": "Revolta do Quebra-Quilos",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Mascates",
+      "year": 1710,
+      "topic": "Conflitos coloniais",
+      "trend": "dívidas e elites locais",
+      "portugueseArticle": "Guerra dos Mascates",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Revolt of the Mercenaries",
+      "year": 1828,
+      "topic": "Primeiro Reinado",
+      "trend": "motins militares no Rio",
+      "portugueseArticle": "Revolta dos Mercenários",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1958 FIFA World Cup final",
+      "year": 1958,
+      "topic": "Futebol brasileiro",
+      "trend": "palmeiras lucas barbosa",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1958",
+      "date": null,
+      "status": null
+    }
+  ]
+}
