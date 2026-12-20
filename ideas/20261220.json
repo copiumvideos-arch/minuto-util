@@ -1,0 +1,51 @@
+{
+  "date": "20261220",
+  "sentAt": "2026-12-20T14:59:01.7354777+00:00",
+  "ideas": [
+    {
+      "article": "São Vicente, São Paulo",
+      "year": 1532,
+      "topic": "Colonização",
+      "trend": "Descoberta do Brasil",
+      "portugueseArticle": "São Vicente (São Paulo)",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Salvador, Bahia",
+      "year": 1549,
+      "topic": "Colonização",
+      "trend": "Fundação das cidades coloniais",
+      "portugueseArticle": "Salvador",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Tropicália",
+      "year": 1968,
+      "topic": "Cultura",
+      "trend": "Gilberto Gil",
+      "portugueseArticle": "Tropicália",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Xou da Xuxa",
+      "year": 1986,
+      "topic": "Cultura pop",
+      "trend": "Xuxa",
+      "portugueseArticle": "Xou da Xuxa",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Brazil–Cuba relations",
+      "year": 1975,
+      "topic": "Política externa",
+      "trend": "Cuba",
+      "portugueseArticle": "Relações entre Brasil e Cuba",
+      "date": null,
+      "status": null
+    }
+  ]
+}
