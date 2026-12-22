@@ -1,0 +1,78 @@
+{
+  "date": "20261222",
+  "sentAt": "2026-12-22T16:20:34.2684414+00:00",
+  "ideas": [
+    {
+      "article": "Religious Issue",
+      "year": 1872,
+      "topic": "Império",
+      "trend": "Nomeação de arcebispo",
+      "portugueseArticle": "Questão religiosa",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Marajoara culture",
+      "year": 800,
+      "topic": "Brasil Pré-Cabralino",
+      "trend": "História da Amazônia",
+      "portugueseArticle": "Marajoaras",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1962 FIFA World Cup final",
+      "year": 1962,
+      "topic": "Futebol",
+      "trend": "Notícias sobre futebol",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1962",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "António Raposo Tavares",
+      "year": 1628,
+      "topic": "Bandeirantes",
+      "trend": "Expansão territorial",
+      "portugueseArticle": "Raposo Tavares",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Roberto Landell de Moura",
+      "year": 1899,
+      "topic": "Invenções Brasileiras",
+      "trend": "Ciência e Tecnologia",
+      "portugueseArticle": "Roberto Landell de Moura",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Anita Garibaldi",
+      "year": 1839,
+      "topic": "Grandes Personagens",
+      "trend": "História do Sul",
+      "portugueseArticle": "Anita Garibaldi",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Amazon Theatre",
+      "year": 1896,
+      "topic": "Cultura e Arquitetura",
+      "trend": "Belle Époque Amazônica",
+      "portugueseArticle": "Teatro Amazonas",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Inter-American Peace Force",
+      "year": 1965,
+      "topic": "Guerra Fria",
+      "trend": "Intervenções internacionais",
+      "portugueseArticle": "Força Interamericana de Paz",
+      "date": null,
+      "status": null
+    }
+  ]
+}
