@@ -1,0 +1,78 @@
+{
+  "date": "20261223",
+  "sentAt": "2026-12-23T16:07:19.7468807+00:00",
+  "ideas": [
+    {
+      "article": "Plano Real",
+      "year": 1994,
+      "topic": "Economia",
+      "trend": "ipca-15",
+      "portugueseArticle": "Plano Real",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Bartolomeu de Gusmão",
+      "year": 1709,
+      "topic": "Invenções",
+      "trend": "aeronave",
+      "portugueseArticle": "Bartolomeu de Gusmão",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Diretas Já",
+      "year": 1984,
+      "topic": "Democracia",
+      "trend": "tribunal",
+      "portugueseArticle": "Diretas Já",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "War of the Mascates",
+      "year": 1710,
+      "topic": "Revoltas coloniais",
+      "trend": "Grandes conflitos",
+      "portugueseArticle": "Guerra dos Mascates",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Serra Pelada",
+      "year": 1980,
+      "topic": "Amazônia",
+      "trend": "Garimpo e corrida do ouro",
+      "portugueseArticle": "Serra Pelada",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Cabanada",
+      "year": 1832,
+      "topic": "Revoltas imperiais",
+      "trend": "História militar",
+      "portugueseArticle": "Cabanada",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1994 FIFA World Cup final",
+      "year": 1994,
+      "topic": "Futebol",
+      "trend": "Futebol",
+      "portugueseArticle": "Final da Copa do Mundo FIFA de 1994",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Aberdeen Act",
+      "year": 1845,
+      "topic": "Abolicionismo",
+      "trend": "Direitos humanos",
+      "portugueseArticle": "Bill Aberdeen",
+      "date": null,
+      "status": null
+    }
+  ]
+}
