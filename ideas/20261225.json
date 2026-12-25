@@ -1,0 +1,60 @@
+{
+  "date": "20261225",
+  "sentAt": "2026-12-25T16:09:00.5008191+00:00",
+  "ideas": [
+    {
+      "article": "Forte dos Reis Magos",
+      "year": 1598,
+      "topic": "Brasil Colônia",
+      "trend": "Natal (Rio Grande do Norte)",
+      "portugueseArticle": "Forte dos Reis Magos",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "1999 Southern Brazil blackout",
+      "year": 1999,
+      "topic": "República",
+      "trend": "Sem luz na véspera de Natal",
+      "portugueseArticle": "Apagão no Brasil e Paraguai em 1999",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Women's rights in Brazil",
+      "year": 1932,
+      "topic": "Era Vargas",
+      "trend": "Oposição cresce, mira anistia",
+      "portugueseArticle": "Sufrágio feminino no Brasil",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Revolt of the Muckers",
+      "year": 1874,
+      "topic": "Império",
+      "trend": "Conflitos religiosos no Brasil",
+      "portugueseArticle": "Revolta dos Muckers",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Night of the Bottle Fight",
+      "year": 1831,
+      "topic": "Primeiro Reinado",
+      "trend": "Tensão política e protestos",
+      "portugueseArticle": "Noite das Garrafadas",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Caldeirão de Santa Cruz do Deserto",
+      "year": 1937,
+      "topic": "Era Vargas",
+      "trend": "Movimentos messiânicos do Nordeste",
+      "portugueseArticle": "Caldeirão de Santa Cruz do Deserto",
+      "date": null,
+      "status": null
+    }
+  ]
+}
