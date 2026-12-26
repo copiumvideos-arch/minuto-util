@@ -1,0 +1,60 @@
+{
+  "date": "20261226",
+  "sentAt": "2026-12-26T15:28:43.5256518+00:00",
+  "ideas": [
+    {
+      "article": "Paulo Afonso Hydroelectric Complex",
+      "year": 1955,
+      "topic": "Grandes Obras",
+      "trend": "Crise de energia elétrica",
+      "portugueseArticle": "Complexo Hidrelétrico de Paulo Afonso",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Portuguese conquest of Maranhão",
+      "year": 1614,
+      "topic": "Conflitos Coloniais",
+      "trend": "Defesa de território",
+      "portugueseArticle": "Batalha de Guaxenduba",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Marajoara culture",
+      "year": 800,
+      "topic": "Brasil Pré-Cabralino",
+      "trend": "Arte e arqueologia",
+      "portugueseArticle": "Marajoaras",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Rede Tupi",
+      "year": 1950,
+      "topic": "Comunicação e Cultura",
+      "trend": "História da televisão",
+      "portugueseArticle": "Rede Tupi",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Cohen Plan",
+      "year": 1937,
+      "topic": "História Política",
+      "trend": "Desinformação e conspirações",
+      "portugueseArticle": "Plano Cohen",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "March of the One Hundred Thousand",
+      "year": 1968,
+      "topic": "Movimentos Sociais",
+      "trend": "Manifestações populares",
+      "portugueseArticle": "Passeata dos Cem Mil",
+      "date": null,
+      "status": null
+    }
+  ]
+}
