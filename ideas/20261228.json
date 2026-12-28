@@ -1,0 +1,33 @@
+{
+  "date": "20261228",
+  "sentAt": "2026-12-28T19:37:02.5594189+00:00",
+  "ideas": [
+    {
+      "article": "Rio Branco Law",
+      "year": 1871,
+      "topic": "Direitos civis",
+      "trend": "Direitos das mulheres no Brasil",
+      "portugueseArticle": "Lei do Ventre Livre",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Plano Real",
+      "year": 1994,
+      "topic": "Economia",
+      "trend": "Inflação e economia no Brasil",
+      "portugueseArticle": "Plano Real",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Federalist Revolution",
+      "year": 1893,
+      "topic": "Revoltas regionais",
+      "trend": "Conflitos no sul do Brasil",
+      "portugueseArticle": "Revolução Federalista",
+      "date": null,
+      "status": null
+    }
+  ]
+}
