@@ -1,0 +1,51 @@
+{
+  "date": "20270101",
+  "sentAt": "2027-01-01T17:06:58.5655496+00:00",
+  "ideas": [
+    {
+      "article": "Praieira revolt",
+      "year": 1848,
+      "topic": "Revoltas do Império",
+      "trend": "Corrida Internacional de São Silvestre",
+      "portugueseArticle": "Revolução Praieira",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Plano Real",
+      "year": 1994,
+      "topic": "Economia",
+      "trend": "cobrança de IR nas LCIs",
+      "portugueseArticle": "Plano Real",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Trans-Amazonian Highway",
+      "year": 1972,
+      "topic": "Infraestrutura",
+      "trend": "guaratuba",
+      "portugueseArticle": "Rodovia Transamazônica",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Carandiru massacre",
+      "year": 1992,
+      "topic": "Violência urbana",
+      "trend": "causa da morte",
+      "portugueseArticle": "Massacre do Carandiru",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Diretas Já",
+      "year": 1984,
+      "topic": "Democracia",
+      "trend": "posse de Lula",
+      "portugueseArticle": "Diretas Já",
+      "date": null,
+      "status": null
+    }
+  ]
+}
