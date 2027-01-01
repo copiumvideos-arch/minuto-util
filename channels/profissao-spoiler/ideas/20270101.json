@@ -1,0 +1,78 @@
+{
+  "date": "20270101",
+  "sentAt": "2027-01-01T17:00:33.7448434+00:00",
+  "ideas": [
+    {
+      "article": "Batman: Arkham Knight",
+      "year": 2015,
+      "topic": "Bastidores dos games",
+      "trend": "Filmes de super-heróis",
+      "portugueseArticle": "Batman: Arkham Knight",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Starfield (video game)",
+      "year": 2023,
+      "topic": "Curiosidades de games",
+      "trend": "Sonda da Nasa registra Marte",
+      "portugueseArticle": "Starfield",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Tekken 8",
+      "year": 2024,
+      "topic": "Curiosidades de games",
+      "trend": "Sylvester Stallone",
+      "portugueseArticle": "Tekken 8",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "God of War (2005 video game)",
+      "year": 2005,
+      "topic": "Bastidores dos games",
+      "trend": "clássico",
+      "portugueseArticle": "God of War (jogo eletrônico de 2005)",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Mario Kart 8",
+      "year": 2014,
+      "topic": "Recordes dos games",
+      "trend": "clássico",
+      "portugueseArticle": "Mario Kart 8",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Assassin's Creed II",
+      "year": 2009,
+      "topic": "Bastidores dos games",
+      "trend": "clássico",
+      "portugueseArticle": "Assassin's Creed II",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Far Cry 5",
+      "year": 2018,
+      "topic": "Curiosidades de games",
+      "trend": "clássico",
+      "portugueseArticle": "Far Cry 5",
+      "date": null,
+      "status": null
+    },
+    {
+      "article": "Resident Evil 5",
+      "year": 2009,
+      "topic": "Curiosidades de games",
+      "trend": "clássico",
+      "portugueseArticle": "Resident Evil 5",
+      "date": null,
+      "status": null
+    }
+  ]
+}
